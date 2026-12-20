@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Coffee butterfly</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css" integrity="sha512-x9WwyMYBnlXMNQ6kQ/Lyzu1NqIhLQKL5Oq6xByfXuRj7s9CskyCbLv/1IjqzJmXwFXWr0ov6jBV7Qbc0hh9nHg==" crossorigin="anonymous" referrerpolicy="no-referrer">
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <!-- nav -->
+  <nav id="nav1">
+    <div class="navbar">
+      <!-- logo -->
+      <img src="/imgs/logo.png" width="60">
+      <!-- links -->
+      <ul>
+        <li><a href="#nav1">Home</a></li>
+        <li><a href="#type1">Content</a></li>
+        <li><a href="#collection1">About</a></li>
+      </ul>
+      <!-- button -->
+      <button onclick="book()">Sign New</button>
+    </div>
+  </nav>
+  <!-- hero section -->
+  <hero>
+    <div class="hero">
+      <!-- show -->
+      <div class="show">
+        <img src="/imgs/front.gif" width="330">
+      </div>
+      <!-- About intro -->
+      <div class="intro">
+        <h1>Coffee</h1>
+        <h3>butterfly</h3>
+        <p>Coffee Done Right, And Food Worth Talking About</p>
+      </div>
+    </div>
+  </hero>
+  <!-- section collection -->
+  <section class="collection" id="collection1">
+    <!-- text collection -->
+    <div class="text" data-aos="fade-right">
+      <p>At bun & hemaya, you'll find plenty of choices<br>in every section, so everyone can find what they're cracving</p>
+    </div>
+    <!-- clock collection -->
+    <div class="clock">
+      <img src="/imgs/clock.png" width="330">
+    </div>
+    
+  </section>
+  <!-- section meals -->
+  <section class="meals">
+    <!-- product 3-->
+    <div class="product">
+      <h3>Meal 3: The Full Breakfast</h3>
+      <img src="/imgs/meal_3.png" width="270" data-aos="flip-left">
+    </div>
+    <!-- product 2-->
+    <div class="product">
+      <h3>Meal 2: The Sweet Breakfast</h3>
+      <img src="/imgs/meal_2.png" width="270" data-aos="flip-left">
+    </div>
+    <!-- product 1-->
+    <div class="product">
+      <h3>Meal 1: The Fresh Start</h3>
+      <img src="/imgs/meal_1.png" width="270" data-aos="flip-left">
+    </div>
+    
+  </section>
+  <!-- section  package -->
+  <section class="package">
+    <div class="order">
+      <p data-aos="fade-up"><span>Ready to Book?</span><br>Easily reserve your spot by clicking the button below</p>
+      <button onclick="book()">Book Now!</button>
+    </div>
+  </section>
+  <!-- section type -->
+  <section class="type" id="type1">
+    <!-- type coffee -->
+    <div class="coffee">
+      <img src="/imgs/type.png" width="300">
+    </div>
+    <!-- type option -->
+    <div class="option" data-aos="zoom-up">
+      <p>Discover the perfect coffee experience with our finest selection of premium coffee beans, carefully crafted to bring you rich flavors, exceptional<br> quality, and unforgettable moments.Every cup is made with passion, turning your everyday coffee into a luxurious experience.</p>
+    </div>
+  </section>
+  <!-- section rate -->
+  <section class="evaluation">
+    <!-- total rate -->
+    <div class="total-rate">
+      <div class="rate" data-aos="fade-right">
+        <h2>Lylia</h2>
+        <h5>☆☆☆☆☆</h5>
+        <p>Homma Coffee House has quickly become my go-to place for both work and relaxation.<br> The cozy atmosphere, paired with the soothing music and perfectly brewed coffee.</p>
+      </div>
+    
+      <div class="rate" data-aos="fade-right">
+        <h2>Aurora</h2>
+        <h5>☆☆☆☆☆</h5>
+        <p>Every time I walk into Homma Coffee House, I'm greeted with the comforting<br> aroma of freshly ground beans and a warm smile from the staff. The attention to detail from the beautifully...</p>
+      </div>
+      
+      <div class="rate" data-aos="fade-right">
+        <h2>Mijel</h2>
+        <h5>☆☆☆☆☆</h5>
+        <p>I absolutely love the experience at Homma Coffee House! The atmosphere<br> is so peaceful and welcoming, the coffee tastes amazing, and the staff are always friendly and helpful. Definitely one of my favorite places to relax and enjoy a perfect cup of coffee!</p>
+      </div>
+      
+    </div>
+    <!-- photo -->
+    <div class="store">
+      <p>Hear what our lovely guests have to say about their experience at Homma</p>
+      <img src="/imgs/store.jpg" width="330" data-aos="fade-up">
+    </div>
+  </section>
+  <!-- section menu -->
+  <section class="menu" id="book">
+    <h2>Signature Collection</h2>
+    <p>our handpicked brees crafted for every coffee lover</p>
+    <!-- cards 1 -->
+    <div class="cards">
+      
+      <div class="card" data-aos="fade-up">
+      <img src="/imgs/iced_mocha.png" width="192">
+        <h4>Iced Mocha</h4>
+        <h5>$15</h5>
+        <button onclick="sold()">Order Now</button>
+      </div>
+      
+      <div class="card" data-aos="fade-up">
+        <img src="/imgs/cold_Brew.png" width="180">
+        <h4>Cold Brew</h4>
+        <h5>$10</h5>
+        <button onclick="sold()">Order Now</button>
+      </div>
+      
+      <div class="card" data-aos="fade-up">
+        <img src="/imgs/cappuccino.png" width="250">
+        <h4>Cappuccino</h4>
+        <h5>$20</h5>
+        <button onclick="sold()">Order Now</button>
+      </div>
+      
+    </div>
+   <!-- cards 2 -->
+    <div class="cards">
+      
+      <div class="card" data-aos="fade-up">
+        <img src="/imgs/flat_white.png" width="250">
+        <h4>Flat White</h4>
+        <h5>$25</h5>
+        <button onclick="sold()">Order Now</button>
+      </div>
+      
+      <div class="card" data-aos="fade-up">
+        <img src="/imgs/turkish_coffe.png" width="190">
+        <h4>Turkish Coffee</h4>
+        <h5>$7.5</h5>
+        <button onclick="sold()">Order Now</button>
+      </div>
+      
+      <div class="card" data-aos="fade-up">
+        <img src="/imgs/Latte.png" width="230">
+        <h4>Latte</h4>
+        <h5>$12</h5>
+        <button onclick="sold()">Order Now</button>
+      </div>
+      
+    </div>
+  </section><hr><br>
+  <!-- end footer -->
+ <section class="footer">
+   <div class="products">
+     <h2>Products</h2>
+     <p>
+• Coffee
+• Milkshakes
+• Fresh Juices
+• Desserts
+• Special Offers
+     </p>
+   </div>
+   
+   <div class="categories">
+     <h2>Categories</h2>
+     <p>
+• Hot Coffee
+• Cold Coffee
+• Cappuccino
+• Espresso
+• Smoothies
+     </p>
+   </div>
+   
+   <div class="about">
+     <h2>About Us</h2>
+     <p>
+• Our Story
+• Contact Us
+• Our Location
+• FAQs
+• Careers
+     </p>
+   </div>
+ </section>
+  <!-- Script js -->
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script src="script.js"></script>
+</body>
+
+</html>
