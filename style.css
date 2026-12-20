@@ -127,7 +127,7 @@ nav{
 }
 /* section package */
 .package{
-  background-image:url("/imgs/slide.png");
+  background-image:url("slide.png");
   background-size: cover;
   background-repeat: no-repeat;
   height:80vh;
